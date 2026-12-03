@@ -1,0 +1,28 @@
+# Python environments & caches
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+.env.*
+
+# Node / frontend build artifacts
+node_modules/
+dist/
+
+# Model weights, databases, and runtime storage
+*.pt
+*.db
+*.sqlite
+*.sqlite3
+storage/
+backend/storage/
+
+# Large media & generated binaries
+walkthrough_media/
+*.mp4
+*.avi
+*.mov
+*.webp
+report.pdf
